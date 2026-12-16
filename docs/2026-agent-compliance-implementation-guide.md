@@ -2,6 +2,8 @@
 
 *A practical reference for regulatory compliance, security implementation, audit assurance, and legal strategy in autonomous AI systems.*
 
+**Last substantive update:** 19 November 2026 · **Revision history:** [commit history for this file](https://github.com/loukerner/DAIAA/commits/main/docs/2026-agent-compliance-implementation-guide.md)
+
 > **Warning:** This guide is a structured compliance and technical reference, not legal advice. Where this document conflicts with primary legislation, official regulatory guidance, or binding standards, those primary sources control.
 
 # 1. Executive Summary
