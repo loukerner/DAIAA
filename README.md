@@ -30,11 +30,10 @@ Comments are welcome from anyone with a GitHub account — you do not need to be
 ## Repository layout
 
 ```
-docs/           Reference documentation, including the compliance guide
-standards/      The AAIP standards-proposal track: process, template, index
-consultations/  Responses to regulator calls for evidence and consultations
-feedback/       Written reviews of the documents in this repository
-LICENSE         Apache-2.0
+docs/        Reference documentation, including the compliance guide
+standards/   The AAIP standards-proposal track: process, template, index
+feedback/    Written reviews of the documents in this repository
+LICENSE      Apache-2.0
 ```
 
 ## What this repository is not
